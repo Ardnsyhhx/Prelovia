@@ -41,52 +41,22 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyBnZGwTjGNiBEjAT4OIHiiKsfiQ_FDLyf8',
-    appId: '1:860218532898:web:b20b5a75aff72514f8567b',
-    messagingSenderId: '860218532898',
-    projectId: 'mobile-prelovia',
-    authDomain: 'mobile-prelovia.firebaseapp.com',
-    storageBucket: 'mobile-prelovia.firebasestorage.app',
-    measurementId: 'G-YVV5PDVSPV',
+    
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyB58WXqAkL6a8jp49LkePmxee7Ne5ioVKI',
-    appId: '1:860218532898:android:2c0f23cd10af5e95f8567b',
-    messagingSenderId: '860218532898',
-    projectId: 'mobile-prelovia',
-    storageBucket: 'mobile-prelovia.firebasestorage.app',
+    
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyCkmyg3iq4Ac8orfj-B1vIxvpGcagLl_eA',
-    appId: '1:860218532898:ios:4fc9ad6c2de5ee9ef8567b',
-    messagingSenderId: '860218532898',
-    projectId: 'mobile-prelovia',
-    storageBucket: 'mobile-prelovia.firebasestorage.app',
-    iosClientId:
-        '860218532898-cl0lni6124oraa8j9r05hasjfcgjc9sf.apps.googleusercontent.com',
-    iosBundleId: 'com.example.mobilePrelovia',
+    
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyCkmyg3iq4Ac8orfj-B1vIxvpGcagLl_eA',
-    appId: '1:860218532898:ios:4fc9ad6c2de5ee9ef8567b',
-    messagingSenderId: '860218532898',
-    projectId: 'mobile-prelovia',
-    storageBucket: 'mobile-prelovia.firebasestorage.app',
-    iosClientId:
-        '860218532898-cl0lni6124oraa8j9r05hasjfcgjc9sf.apps.googleusercontent.com',
-    iosBundleId: 'com.example.mobilePrelovia',
+    
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyBnZGwTjGNiBEjAT4OIHiiKsfiQ_FDLyf8',
-    appId: '1:860218532898:web:da5c869496796925f8567b',
-    messagingSenderId: '860218532898',
-    projectId: 'mobile-prelovia',
-    authDomain: 'mobile-prelovia.firebaseapp.com',
-    storageBucket: 'mobile-prelovia.firebasestorage.app',
-    measurementId: 'G-7174VWRSWZ',
+   
   );
 }
