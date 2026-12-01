@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "860218532898",
+    "project_id": "mobile-prelovia",
+    "storage_bucket": "mobile-prelovia.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:860218532898:android:2c0f23cd10af5e95f8567b",
+        "android_client_info": {
+          "package_name": "com.example.mobile_prelovia"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "860218532898-5ve52sobdei4qqk7oklobhdnaqeknr5r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB58WXqAkL6a8jp49LkePmxee7Ne5ioVKI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "860218532898-5ve52sobdei4qqk7oklobhdnaqeknr5r.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
